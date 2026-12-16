@@ -1,7 +1,7 @@
 // TELEGRAM BOT CONFIGURATION (Static client-side mode)
 // Replace with your Telegram Bot Token and Chat ID before publishing.
-const TELEGRAM_BOT_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN";
-const TELEGRAM_CHAT_ID = "YOUR_TELEGRAM_CHAT_ID";
+const TELEGRAM_BOT_TOKEN = "7595235813:AAHejxJAHqWp_1Z_omQs6CKpfC78tR86eac";
+const TELEGRAM_CHAT_ID = "1567767754";
 
 const CURRENCY = "RM";
 const PRODUCTS_KEY = "atokie_products_v3";
