@@ -1,5 +1,5 @@
 /* DEMO ONLY: this password is visible in the site's source code. Use a real backend for production security. */
-const ADMIN_PASSWORD = "CHANGE-ME-1234"; // Change this before publishing.
+const ADMIN_PASSWORD = "Mukhriz1"; // Change this before publishing.
 const PRODUCTS_KEY = "atokie_products_v3";
 const ORDERS_KEY = "atokie_orders_v2";
 const $ = id => document.getElementById(id);
