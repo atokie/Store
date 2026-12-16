@@ -1,0 +1,18 @@
+[
+  { "id": "ml-86", "category": "mlbb", "name": "86 Diamonds", "description": "Mobile Legends", "price": 5.00, "icon": "💎", "popular": false },
+  { "id": "ml-172", "category": "mlbb", "name": "172 Diamonds", "description": "Mobile Legends", "price": 10.00, "icon": "💎", "popular": false },
+  { "id": "ml-257", "category": "mlbb", "name": "257 Diamonds", "description": "Mobile Legends", "price": 15.00, "icon": "💎", "popular": true },
+  { "id": "ml-344", "category": "mlbb", "name": "344 Diamonds", "description": "Mobile Legends", "price": 20.00, "icon": "💎", "popular": false },
+  { "id": "ml-514", "category": "mlbb", "name": "514 Diamonds", "description": "Mobile Legends", "price": 30.00, "icon": "💎", "popular": false },
+  { "id": "ml-706", "category": "mlbb", "name": "706 Diamonds", "description": "Mobile Legends", "price": 40.00, "icon": "💎", "popular": false },
+  { "id": "rbx-100", "category": "robux", "name": "100 Robux", "description": "Roblox (Username Only)", "price": 4.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-200", "category": "robux", "name": "200 Robux", "description": "Roblox (Username Only)", "price": 8.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-300", "category": "robux", "name": "300 Robux", "description": "Roblox (Username Only)", "price": 12.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-400", "category": "robux", "name": "400 Robux", "description": "Roblox (Username Only)", "price": 16.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-500", "category": "robux", "name": "500 Robux", "description": "Roblox (Username Only)", "price": 20.00, "icon": "🪙", "popular": true },
+  { "id": "rbx-600", "category": "robux", "name": "600 Robux", "description": "Roblox (Username Only)", "price": 24.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-700", "category": "robux", "name": "700 Robux", "description": "Roblox (Username Only)", "price": 28.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-800", "category": "robux", "name": "800 Robux", "description": "Roblox (Username Only)", "price": 32.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-900", "category": "robux", "name": "900 Robux", "description": "Roblox (Username Only)", "price": 36.00, "icon": "🪙", "popular": false },
+  { "id": "rbx-1000", "category": "robux", "name": "1000 Robux", "description": "Roblox (Username Only)", "price": 40.00, "icon": "🪙", "popular": false }
+]

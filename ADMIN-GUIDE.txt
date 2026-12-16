@@ -1,0 +1,28 @@
+ATOKIESTORE ADMIN DASHBOARD & TELEGRAM SETUP
+
+1. TELEGRAM BOT NOTIFICATION (script.js)
+- Buka script.js di bahagian atas.
+- Tukar TELEGRAM_BOT_TOKEN dengan token bot dari @BotFather.
+- Tukar TELEGRAM_CHAT_ID dengan Chat ID Telegram anda.
+- Apabila pelanggan membuat pesanan, bot akan menghantar butiran pesanan bersama gambar bukti pembayaran ke Telegram anda.
+
+2. BUKA ADMIN DASHBOARD
+- Buka URL website anda dan tambah /admin.html di hujung URL.
+  Contoh: https://your-site.netlify.app/admin.html
+- Kata laluan demo: CHANGE-ME-1234
+- Sebelum deploy, buka admin.js dan tukar ADMIN_PASSWORD kepada kata laluan anda sendiri.
+
+3. PENGURUSAN PRODUK
+- Tambah, edit atau padam produk MLBB atau Robux melalui bahagian Manage Products.
+- Produk yang diurus disimpan dalam localStorage browser/peranti tersebut.
+
+4. STATUS PESANAN
+- Pending: pesanan baru menunggu semakan bayaran.
+- Canceled: pesanan dibatalkan.
+- Approved: bayaran telah disahkan/diluluskan.
+- Successful: topup telah selesai dihantar kepada pelanggan.
+
+5. HAD VERSI STATIK (TANPA DATABASE)
+- Data localStorage hanya diselaraskan pada browser/peranti yang sama.
+- Semakan status pesanan (Check Order) dan Admin Dashboard membaca data dari localStorage browser tersebut.
+- Untuk berkongsi status pesanan antara telefon pelanggan dan peranti admin, sistem memerlukan backend/database (contohnya Supabase atau Firebase).

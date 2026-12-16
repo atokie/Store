@@ -1,0 +1,45 @@
+ATOKIESTORE - CARA TAMBAH / UBAH PRODUK DAN HARGA
+
+Fail yang perlu diedit: products.json
+Buka fail ini menggunakan text editor (contohnya Acode di Android).
+
+FORMAT SATU PRODUK:
+{
+  "id": "ml-999",
+  "name": "999 Diamonds",
+  "description": "Mobile Legends",
+  "price": 50.00,
+  "icon": "💎",
+  "popular": false
+}
+
+CARA TAMBAH PRODUK:
+1. Buka products.json.
+2. Tambah satu objek produk di dalam [ ... ].
+3. Asingkan setiap objek dengan koma.
+4. Isi name dan price. Harga ialah nombor tanpa RM atau tanda petik.
+5. Simpan fail.
+6. Upload semula products.json bersama fail website ke Netlify.
+
+CARA UBAH HARGA:
+Cari "price" pada produk yang betul dan ubah nombornya.
+Contoh: "price": 12.50
+
+CARA BUANG PRODUK:
+Padam keseluruhan objek produk tersebut termasuk koma yang berkaitan.
+
+MAKSUD FIELD:
+- id: ID unik untuk produk (contoh ml-999).
+- name: Nama yang dipaparkan dan dihantar ke WhatsApp.
+- description: Keterangan ringkas.
+- price: Harga dalam RM.
+- icon: Emoji produk.
+- popular: true untuk label POPULAR, false untuk tiada label.
+
+PENTING:
+- Pastikan products.json berada dalam folder yang sama dengan index.html.
+- Pastikan format JSON sah. Jangan letak koma selepas objek terakhir.
+- Selepas mengubah fail, deploy semula folder AtokiStore ke Netlify.
+- Website statik ini tidak mempunyai database. Perubahan products.json perlu dimuat naik oleh pemilik.
+- Harga dalam fail ini dipaparkan kepada pelanggan; sahkan bayaran secara manual sebelum topup.
+- Jangan letak password, API key atau maklumat rahsia dalam fail website.

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101010"><title>Admin Dashboard | AtokieStore</title>
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+<header class="navbar admin-nav"><a class="logo" href="index.html">ATOKIE<span>STORE</span></a><a class="admin-back" href="index.html">← Store</a></header>
+<main class="admin-main">
+  <section class="admin-login" id="loginPanel">
+    <span class="tag">ATOKIESTORE MANAGEMENT</span><h1>ADMIN <span>LOGIN</span></h1>
+    <p>Masukkan kata laluan admin untuk mengurus produk dan pesanan.</p>
+    <form id="loginForm"><label for="adminPassword">Admin password</label><input id="adminPassword" type="password" autocomplete="current-password" required><button class="submit-btn" type="submit">LOGIN →</button></form>
+    <small class="admin-warning">Kata laluan demo ditetapkan dalam admin.js. Sistem statik ini bukan perlindungan keselamatan sebenar.</small>
+  </section>
+  <section id="dashboard" hidden>
+    <div class="admin-heading"><div><span class="tag">CONTROL PANEL</span><h1>ADMIN <span>DASHBOARD</span></h1><p>Urus katalog MLBB &amp; Robux dan kemas kini status pesanan.</p></div><button id="logoutBtn" class="admin-outline">Log out</button></div>
+    <div class="admin-stats" id="stats"></div>
+    <section class="admin-section"><div class="admin-section-title"><div><span class="tag">CATALOGUE</span><h2>MANAGE <span>PRODUCTS</span></h2></div></div>
+      <form id="productForm" class="admin-product-form">
+        <input type="hidden" id="editProductId">
+        <label>Game
+          <select id="productCategory">
+            <option value="mlbb">MLBB Diamonds</option>
+            <option value="robux">Roblox (Robux)</option>
+          </select>
+        </label>
+        <label>Product name<input id="productName" required maxlength="80" placeholder="100 Robux"></label>
+        <label>Description<input id="productDescription" maxlength="120" placeholder="Roblox (Username Only)"></label>
+        <label>Price (RM)<input id="productPrice" type="number" min="0" step="0.01" required placeholder="4.00"></label>
+        <label>Icon<input id="productIcon" maxlength="8" value="💎"></label>
+        <label class="admin-check"><input id="productPopular" type="checkbox"> Popular</label>
+        <div class="admin-form-actions"><button class="submit-btn" type="submit" id="saveProductBtn">ADD PRODUCT</button><button type="button" class="admin-outline" id="cancelEditBtn" hidden>Cancel edit</button></div>
+      </form>
+      <div class="admin-table-wrap"><table class="admin-table"><thead><tr><th>Game</th><th>Product</th><th>Price</th><th>Popular</th><th>Actions</th></tr></thead><tbody id="productRows"></tbody></table></div>
+      <p class="admin-warning">Perubahan produk disimpan pada browser/peranti ini sahaja. Untuk paparan kepada semua pelanggan, sistem memerlukan pangkalan data atau deploy semula fail produk.</p>
+    </section>
+    <section class="admin-section"><div class="admin-section-title"><div><span class="tag">ORDER MANAGEMENT</span><h2>CUSTOMER <span>ORDERS</span></h2></div><button id="refreshOrdersBtn" class="admin-outline">Refresh</button></div>
+      <div class="order-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="canceled">Canceled</button>
+        <button class="filter-btn" data-filter="approved">Approved</button>
+        <button class="filter-btn" data-filter="successful">Successful</button>
+      </div>
+      <div id="ordersList" class="admin-orders"></div>
+      <p class="admin-warning">Nota: pesanan hanya muncul di sini jika dibuat dalam browser/peranti yang sama.</p>
+    </section>
+  </section>
+</main>
+<script src="admin.js"></script>
+</body></html>

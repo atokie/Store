@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101010">
+    <title>AtokieStore | MLBB &amp; Robux Top Up</title>
+    <meta name="description" content="AtokieStore - Kedai topup Diamond Mobile Legends dan Robux Roblox. Mudah, pantas dan dipercayai.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">
+            ATOKIE<span>STORE</span>
+        </a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#track">Check Order</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="tag">🔥 YOUR TRUSTED TOPUP STORE</div>
+
+                <h1>
+                    POWER UP<br>
+                    YOUR <span>GAME.</span>
+                </h1>
+
+                <p>
+                    Topup Mobile Legends &amp; Roblox Robux dengan mudah
+                    bersama AtokieStore.
+                </p>
+
+                <a href="#products" class="primary-btn">
+                    BROWSE PACKAGES →
+                </a>
+
+                <div class="hero-info">
+                    <div>
+                        <strong>MLBB &amp; ROBUX</strong>
+                        <small>GAMES</small>
+                    </div>
+                    <div>
+                        <strong>MANUAL</strong>
+                        <small>TOPUP</small>
+                    </div>
+                    <div>
+                        <strong>SAFE</strong>
+                        <small>ORDER</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="orange-circle"></div>
+                <div class="diamond">
+                    💎
+                </div>
+                <div class="floating-text">MLBB &amp; ROBUX</div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="feature">
+                <span>⚡</span>
+                <div>
+                    <h3>Easy Order</h3>
+                    <p>Pesanan mudah dibuat</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span>🔒</span>
+                <div>
+                    <h3>Secure</h3>
+                    <p>Maklumat pelanggan dijaga</p>
+                </div>
+            </div>
+
+            <div class="feature">
+                <span>🎮</span>
+                <div>
+                    <h3>MLBB &amp; Roblox</h3>
+                    <p>Diamonds &amp; Robux (RM4 / 100)</p>
+                </div>
+            </div>
+        </section>
+
+
+<section class="products" id="products">
+    <div class="section-heading">
+        <span class="tag">OUR PRODUCTS</span>
+        <h2>CHOOSE YOUR <span>TOP UP</span></h2>
+        <p>Pilih pakej Diamond Mobile Legends atau Robux anda.</p>
+    </div>
+
+    <div class="category-tabs" role="tablist" aria-label="Pilih permainan">
+        <button type="button" class="category-tab active" data-category="mlbb" role="tab" aria-selected="true">
+            💎 MLBB Diamonds
+        </button>
+        <button type="button" class="category-tab" data-category="robux" role="tab" aria-selected="false">
+            🪙 Roblox (Robux)
+        </button>
+    </div>
+
+    <div class="product-grid" id="productGrid" aria-live="polite">
+        <p class="products-loading">Loading products...</p>
+    </div>
+</section>
+
+<!-- ORDER FORM -->
+
+<section class="order-section" id="order">
+    <div class="order-container">
+
+        <div class="section-heading">
+            <span class="tag">PLACE YOUR ORDER</span>
+            <h2>COMPLETE YOUR <span>ORDER</span></h2>
+            <p>Isi maklumat dengan betul sebelum menghantar pesanan.</p>
+        </div>
+
+        <form id="orderForm">
+
+            <div class="selected-product">
+                <span id="selectedGameBadge">PAKEJ DIPILIH</span>
+                <h3 id="selectedPackage">Belum dipilih</h3>
+                <strong id="selectedPrice">RM0.00</strong>
+            </div>
+
+            <div id="mlbbFields">
+                <label for="playerId">Player ID</label>
+                <input
+                    type="text"
+                    id="playerId"
+                    placeholder="Contoh: 123456789"
+                    inputmode="numeric"
+                    required
+                >
+
+                <label for="zoneId">Zone ID</label>
+                <input
+                    type="text"
+                    id="zoneId"
+                    placeholder="Contoh: 1234"
+                    inputmode="numeric"
+                    required
+                >
+            </div>
+
+            <div id="robuxFields" hidden>
+                <label for="robloxUsername">Roblox Username</label>
+                <input
+                    type="text"
+                    id="robloxUsername"
+                    placeholder="Contoh: PlayerName123"
+                    maxlength="30"
+                >
+            </div>
+
+            <label for="customerName">Nama pelanggan</label>
+            <input
+                type="text"
+                id="customerName"
+                placeholder="Masukkan nama anda"
+                required
+            >
+
+            <label for="customerPhone">Nombor WhatsApp</label>
+            <input
+                type="tel"
+                id="customerPhone"
+                placeholder="Contoh: 0123456789"
+                inputmode="tel"
+                required
+            >
+
+            <div class="order-note" id="orderNote">
+                ⚠️ Pastikan Player ID dan Zone ID betul.
+                AtokieStore tidak bertanggungjawab atas kesilapan
+                maklumat yang diberikan pelanggan.
+            </div>
+
+
+<!-- PAYMENT SECTION -->
+
+<div id="paymentPanel" class="payment-panel" hidden>
+
+    <h3>💳 PAYMENT DETAILS</h3>
+
+    <p class="payment-description">
+        Scan QR di bawah untuk membuat pembayaran DuitNow.
+    </p>
+
+    <div class="payment-total">
+        <span>JUMLAH BAYARAN</span>
+        <h2 id="paymentAmount">RM0.00</h2>
+    </div>
+
+    <div class="qr-container">
+        <img src="qrcode.png" alt="AtokieStore DuitNow QR">
+    </div>
+
+    <p class="qr-instruction">
+        1. Buka aplikasi bank atau e-wallet.<br>
+        2. Scan QR AtokieStore.<br>
+        3. Pastikan jumlah bayaran betul.<br>
+        4. Selesaikan pembayaran.
+    </p>
+
+    <label for="paymentProof">
+        MUAT NAIK BUKTI PEMBAYARAN
+    </label>
+
+    <input
+        type="file"
+        id="paymentProof"
+        accept="image/png,image/jpeg,image/webp"
+    >
+
+    <img
+        id="proofPreview"
+        class="proof-preview"
+        alt="Preview bukti pembayaran"
+        hidden
+    >
+
+    <button type="button" id="sendOrderBtn" class="submit-btn">
+        SUBMIT ORDER →
+    </button>
+
+    <p class="payment-warning">
+        Pesanan hanya akan diproses selepas pembayaran
+        disahkan oleh pihak AtokieStore.
+    </p>
+
+</div>
+
+<button type="submit" id="paymentStartBtn" class="submit-btn">
+    CONTINUE TO PAYMENT →
+</button>
+
+        </form>
+
+        <!-- ORDER CONFIRMATION -->
+        <div id="orderConfirmation" class="order-confirmation" hidden>
+            <span class="tag">ORDER RECEIVED</span>
+            <h3>✅ PESANAN BERJAYA DIHANTAR</h3>
+            <p class="confirm-subtitle">Sila simpan Order ID anda di bawah untuk semakan status pesanan:</p>
+            <div class="order-id-box">
+                <strong id="confirmedOrderId">ATK-00000000</strong>
+                <button type="button" id="copyOrderIdBtn" class="copy-btn">COPY ID</button>
+            </div>
+            <p class="order-reminder">
+                ⚠️ <strong>Peringatan:</strong> Sila simpan atau screenshot Order ID ini.
+                Anda boleh menyemak status pesanan anda di bahagian <a href="#track">Check Order</a>.
+            </p>
+            <p id="telegramNotice" class="telegram-notice"></p>
+            <button type="button" id="newOrderBtn" class="secondary-btn">BUAT PESANAN BARU</button>
+        </div>
+    </div>
+</section>
+
+<!-- ORDER STATUS CHECKER -->
+<section class="track-section" id="track">
+    <div class="order-container">
+        <div class="section-heading">
+            <span class="tag">ORDER TRACKING</span>
+            <h2>CHECK YOUR <span>ORDER STATUS</span></h2>
+            <p>Masukkan Order ID anda untuk menyemak status terkini.</p>
+        </div>
+
+        <form id="trackForm" class="track-form">
+            <input
+                type="text"
+                id="trackOrderId"
+                placeholder="Contoh: ATK-12345678"
+                required
+            >
+            <button type="submit" class="submit-btn">CHECK STATUS →</button>
+        </form>
+
+        <div id="trackResult" class="track-result" hidden></div>
+    </div>
+</section>
+
+
+        <section class="about" id="about">
+            <span class="tag">WHY ATOKIESTORE?</span>
+            <h2>YOUR GAME.<br><span>OUR PRIORITY.</span></h2>
+            <p>
+                AtokieStore menyediakan pengalaman
+                pembelian Diamond Mobile Legends dan Robux
+                yang mudah dan mesra pelanggan.
+            </p>
+        </section>
+
+        <section class="contact" id="contact">
+            <h2>NEED <span>HELP?</span></h2>
+            <p>Hubungi kami jika anda mempunyai pertanyaan.</p>
+            <a href="mailto:atokiestore@example.com" class="primary-btn">
+                CONTACT US
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">ATOKIE<span>STORE</span></a>
+        <p>© 2026 AtokieStore. All rights reserved.</p>
+        <small>
+            Mobile Legends: Bang Bang and Roblox are trademarks of their respective owners.
+            AtokieStore is an independent top-up store.
+        </small>
+        <p><a href="admin.html" style="color:#ff8a1d;text-decoration:none;font-size:.8rem">Admin</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
